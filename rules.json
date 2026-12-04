@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rules_version": "2026.12.04.2",
+  "rules_version": "2026.12.04.3",
   "blocked_processes": [
     "PathOfExile_KG.exe",
     "PathOfExile_x64_KG.exe",
@@ -16,14 +16,19 @@
     "PathOfExile2Steam.exe",
     "PathOfExile_x64EGS.exe",
     "DaumGameStarter.exe",
-    "KakaoGamesLauncher.exe"
+    "KakaoGamesLauncher.exe",
+    "KakaogamesStarter.exe"
   ],
   "extra_protected_extensions": [],
   "extra_protected_folders": [],
   "games": {
     "poe1": {
       "display_name": "Path of Exile 1",
-      "default_install_dir": "C:\\Daum Games\\Path of Exile",
+      "default_install_dir": "C:\\Kakaogames\\Path of Exile",
+      "default_install_dirs": [
+        "C:\\Kakaogames\\Path of Exile",
+        "C:\\Daum Games\\Path of Exile"
+      ],
       "documents_subpath": "My Games\\Path of Exile",
       "config_ini": "production_Config.ini",
       "default_local_appdata_subpath": "Path of Exile",
@@ -47,7 +52,12 @@
     },
     "poe2": {
       "display_name": "Path of Exile 2",
-      "default_install_dir": "C:\\Daum Games\\Path of Exile 2",
+      "default_install_dir": "C:\\Kakaogames\\Path of Exile2",
+      "default_install_dirs": [
+        "C:\\Kakaogames\\Path of Exile2",
+        "C:\\Kakaogames\\Path of Exile 2",
+        "C:\\Daum Games\\Path of Exile 2"
+      ],
       "documents_subpath": "My Games\\Path of Exile 2",
       "config_ini": "poe2_production_Config.ini",
       "default_local_appdata_subpath": "Path of Exile 2",
