@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rules_version": "2026.12.04.3",
+  "rules_version": "2026.12.04.4",
   "blocked_processes": [
     "PathOfExile_KG.exe",
     "PathOfExile_x64_KG.exe",
