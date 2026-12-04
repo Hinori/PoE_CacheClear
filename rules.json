@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "rules_version": "2026.12.04.2",
+  "blocked_processes": [
+    "PathOfExile_KG.exe",
+    "PathOfExile_x64_KG.exe",
+    "PathOfExile2_KG.exe",
+    "PathOfExile2_x64_KG.exe",
+    "POE_Launcher.exe",
+    "POE2_Launcher.exe",
+    "PathOfExile.exe",
+    "PathOfExile_x64.exe",
+    "PathOfExileSteam.exe",
+    "PathOfExile_x64Steam.exe",
+    "PathOfExile2.exe",
+    "PathOfExile2Steam.exe",
+    "PathOfExile_x64EGS.exe",
+    "DaumGameStarter.exe",
+    "KakaoGamesLauncher.exe"
+  ],
+  "extra_protected_extensions": [],
+  "extra_protected_folders": [],
+  "games": {
+    "poe1": {
+      "display_name": "Path of Exile 1",
+      "default_install_dir": "C:\\Daum Games\\Path of Exile",
+      "documents_subpath": "My Games\\Path of Exile",
+      "config_ini": "production_Config.ini",
+      "default_local_appdata_subpath": "Path of Exile",
+      "legacy_roaming_appdata_subpath": "Path of Exile",
+      "log_file": "logs\\KakaoClient.txt",
+      "aux_log_patterns": ["KakaoClient_*.bak", "Kgar_*.log", "poelauncher_*.txt"],
+      "install_temp_patterns": ["*.tmp"],
+      "cache_folders": [
+        {"name": "Minimap", "tier": 1, "default_checked": true, "desc": "탐험 미니맵 캐시 (수만 개 소형 파일 누적 시 I/O 저하)"},
+        {"name": "MOTDCache", "tier": 1, "default_checked": true, "desc": "로그인 화면 공지 및 이벤트 배너 캐시"},
+        {"name": "ShopImages", "tier": 1, "default_checked": true, "desc": "인게임 상점(MTX) 아이콘 및 프로모션 이미지 캐시"},
+        {"name": "DailyDealCache", "tier": 1, "default_checked": true, "desc": "일일 할인 로테이션 정보 캐시"},
+        {"name": "Countdown", "tier": 1, "default_checked": true, "desc": "신규 리그 카운트다운 및 시즌 배너 캐시"},
+        {"name": "Shaders", "tier": 2, "default_checked": true, "desc": "엔진 통합 셰이더 캐시 DB (Shaders\\data.mdb)"},
+        {"name": "Pipelines", "tier": 2, "default_checked": true, "desc": "그래픽 파이프라인 상태(PSO) 캐시 DB (Pipelines\\data.mdb)"},
+        {"name": "ShaderCacheD3D12", "tier": 2, "default_checked": true, "renderer": "DirectX12", "only_if_exists": true, "desc": "DirectX 12 개별 셰이더 캐시 폴더"},
+        {"name": "ShaderCacheVulkan", "tier": 2, "default_checked": true, "renderer": "Vulkan", "only_if_exists": true, "desc": "Vulkan 개별 셰이더 캐시 폴더"},
+        {"name": "ShaderCacheD3D11", "tier": 2, "default_checked": true, "renderer": "DirectX11", "only_if_exists": true, "desc": "DirectX 11 개별 셰이더 캐시 폴더"},
+        {"name": "CachedHLSLShaders", "tier": 2, "default_checked": true, "only_if_exists": true, "desc": "엔진 중간 HLSL 셰이더 캐시 폴더"}
+      ]
+    },
+    "poe2": {
+      "display_name": "Path of Exile 2",
+      "default_install_dir": "C:\\Daum Games\\Path of Exile 2",
+      "documents_subpath": "My Games\\Path of Exile 2",
+      "config_ini": "poe2_production_Config.ini",
+      "default_local_appdata_subpath": "Path of Exile 2",
+      "legacy_roaming_appdata_subpath": "Path of Exile 2",
+      "log_file": "logs\\KakaoClient.txt",
+      "aux_log_patterns": ["KakaoClient_*.bak", "Kgar_*.log", "poelauncher_*.txt"],
+      "install_temp_patterns": ["*.tmp"],
+      "cache_folders": [
+        {"name": "Minimap", "tier": 1, "default_checked": true, "desc": "탐험 미니맵 캐시 (수만 개 소형 파일 누적 시 I/O 저하)"},
+        {"name": "MOTDCache", "tier": 1, "default_checked": true, "desc": "로그인 화면 공지 및 이벤트 배너 캐시"},
+        {"name": "ShopImages", "tier": 1, "default_checked": true, "desc": "인게임 상점(MTX) 아이콘 및 프로모션 이미지 캐시"},
+        {"name": "DailyDealCache", "tier": 1, "default_checked": true, "desc": "일일 할인 로테이션 정보 캐시"},
+        {"name": "Countdown", "tier": 1, "default_checked": true, "desc": "신규 리그 카운트다운 및 시즌 배너 캐시"},
+        {"name": "Shaders", "tier": 2, "default_checked": true, "desc": "엔진 통합 셰이더 캐시 DB (Shaders\\data.mdb)"},
+        {"name": "Pipelines", "tier": 2, "default_checked": true, "desc": "그래픽 파이프라인 상태(PSO) 캐시 DB (Pipelines\\data.mdb)"},
+        {"name": "ShaderCacheD3D12", "tier": 2, "default_checked": true, "renderer": "DirectX12", "only_if_exists": true, "desc": "DirectX 12 개별 셰이더 캐시 폴더"},
+        {"name": "ShaderCacheVulkan", "tier": 2, "default_checked": true, "renderer": "Vulkan", "only_if_exists": true, "desc": "Vulkan 개별 셰이더 캐시 폴더"},
+        {"name": "ShaderCacheD3D11", "tier": 2, "default_checked": true, "renderer": "DirectX11", "only_if_exists": true, "desc": "DirectX 11 개별 셰이더 캐시 폴더"},
+        {"name": "CachedHLSLShaders", "tier": 2, "default_checked": true, "only_if_exists": true, "desc": "엔진 중간 HLSL 셰이더 캐시 폴더"}
+      ]
+    }
+  }
+}
