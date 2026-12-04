@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "rules_version": "2026.12.04.3",
+  "rules_version": "2026.12.04.4",
   "blocked_processes": [
     "PathOfExile_KG.exe",
     "PathOfExile_x64_KG.exe",
@@ -37,7 +37,7 @@
       "aux_log_patterns": ["KakaoClient_*.bak", "Kgar_*.log", "poelauncher_*.txt"],
       "install_temp_patterns": ["*.tmp"],
       "cache_folders": [
-        {"name": "Minimap", "tier": 1, "default_checked": true, "desc": "탐험 미니맵 캐시 (수만 개 소형 파일 누적 시 I/O 저하)"},
+        {"name": "Minimap", "tier": 1, "default_checked": true, "desc": "미니맵 캐시 (수만 개 소형 파일 누적 시 I/O 저하)"},
         {"name": "MOTDCache", "tier": 1, "default_checked": true, "desc": "로그인 화면 공지 및 이벤트 배너 캐시"},
         {"name": "ShopImages", "tier": 1, "default_checked": true, "desc": "인게임 상점(MTX) 아이콘 및 프로모션 이미지 캐시"},
         {"name": "DailyDealCache", "tier": 1, "default_checked": true, "desc": "일일 할인 로테이션 정보 캐시"},
